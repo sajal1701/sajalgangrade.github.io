@@ -1,5 +1,22 @@
 # Portfolio review and prioritized update plan
 
+## Implementation update — 31 October 2026
+
+The public page has now been rebuilt as editable HTML, CSS, and JavaScript,
+replacing the old compiled React bundle. Selected projects lead the page;
+JobTrack links to its repository and tests, with architecture, decisions, and
+limitations. The research card describes the local-LLM work without inventing
+benchmark results or a public code link. Experience and education are separate,
+GitHub links use `sajal1701`, and the expired current-intern badge is removed.
+A printable web résumé, native keyboard-accessible case studies, mobile menu,
+page metadata, and a personal favicon have been added.
+
+The review below is the historical assessment of the previous version.
+Remaining evidence work includes a real JobTrack walkthrough, public research
+code/evaluation artefacts, and a data analytics case study. The editable static
+site is an intentional replacement for the missing React source; it does not
+claim to recover the original project. See the README for current commands.
+
 Reviewed 31 October 2026 against portfolio commit
 [`57ab022`](https://github.com/sajal1701/sajalgangrade.github.io/commit/57ab02236a92bc19c7f549245a357c6afba7184c).
 This is a source/content review, not a browser accessibility audit or a measured
