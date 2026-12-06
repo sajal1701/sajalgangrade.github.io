@@ -64,6 +64,8 @@ h1{font-size:clamp(38px,4.1vw,53px);letter-spacing:-.055em;white-space:nowrap}.t
 .case-study>summary{display:flex;align-items:center;gap:18px;padding:17px 32px;font-size:12px;font-weight:550;transition:background .2s}.case-study>summary:hover{background:#24394c55}
 .case-study>summary>span:not(.details-symbol){font-size:11px;font-weight:400;color:var(--muted)}
 .details-symbol{font-size:21px;color:var(--accent);line-height:1;margin-left:auto;font-weight:400;transition:transform .2s;flex-shrink:0}details[open]>summary .details-symbol{transform:rotate(45deg)}
+@keyframes reveal-details{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+details[open]>.case-study-content,details[open]>.earlier-content{animation:reveal-details .25s ease-out}
 .case-study-content{display:grid;grid-template-columns:1fr 1fr;gap:24px 34px;padding:10px 32px 30px}.case-study-content h4{font-size:13px;margin-bottom:9px}.case-study-content p{font-size:12px;line-height:1.85;color:var(--muted)}.case-study-content a{color:var(--accent);text-decoration:underline}
 .research-card{display:grid;grid-template-columns:1.05fr 1fr;border:1px solid #3d375e;border-radius:var(--radius);background:linear-gradient(110deg,#1b1d35,#121a2b);overflow:hidden;margin-top:20px}
 .research-intro{padding:32px 36px}.research-intro h3{font-size:26px;letter-spacing:-.03em;line-height:1.3;margin-top:17px}.research-intro>p:not(.project-category){color:var(--muted);font-size:13px;line-height:1.85;margin-top:16px;max-width:425px}
