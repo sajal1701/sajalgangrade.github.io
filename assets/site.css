@@ -15,7 +15,7 @@ button[hidden]{display:none!important}
 .wordmark{display:inline-flex;align-items:center;gap:13px;font-size:14px;font-weight:550;white-space:nowrap}
 .monogram{font-family:var(--mono);font-weight:700;font-size:22px;letter-spacing:-3px;display:grid;grid-auto-flow:column;align-content:center;justify-content:center;width:43px;height:43px;border:1px solid #45678a;border-radius:12px;background:linear-gradient(140deg,#1c3352,#151a31)}.monogram>span{color:var(--accent)}
 .site-nav{display:flex;align-items:center;gap:28px;font-size:13px;color:var(--muted)}.site-nav a{transition:color .2s}.site-nav a:hover,.site-nav a[aria-current="location"]{color:var(--accent)}.site-nav .nav-contact{border:1px solid #3e506d;border-radius:9px;padding:10px 15px;color:var(--text)}.site-nav span{margin-left:6px}
-.menu-toggle{display:none;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 13px;cursor:pointer}
+.menu-toggle{display:none;min-width:44px;min-height:44px;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 13px;cursor:pointer}
 .hero{padding:78px 0 67px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:68px;align-items:start}
 .eyebrow{text-transform:uppercase;letter-spacing:.13em;font-size:10px;font-weight:600;color:var(--muted)}
 .hero-copy>.eyebrow{display:flex;align-items:center;gap:9px;font-size:10px;margin-bottom:21px}
