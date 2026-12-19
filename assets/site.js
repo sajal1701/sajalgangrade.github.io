@@ -14,12 +14,14 @@ if (menuButton && navigation) {
     menuButton.setAttribute("aria-expanded", String(open));
     navigation.classList.toggle("is-open", open);
   });
-  navigation.addEventListener("focusout", (event) => {
+  const closeOnFocusLeave = (event) => {
     if (menuButton.getAttribute("aria-expanded") === "true" &&
         !navigation.contains(event.relatedTarget) && event.relatedTarget !== menuButton) {
       closeMenu();
     }
-  });
+  };
+  navigation.addEventListener("focusout", closeOnFocusLeave);
+  menuButton.addEventListener("focusout", closeOnFocusLeave);
   navigation.addEventListener("click", (event) => {
     if (event.target.closest("a")) closeMenu();
   });
